@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!-- BANNER POSTER -->
+<div class="banner">
+  <img src="https://i.ibb.co/1tNZ4dgX/file-0000000059187208931d8a5e5d8e9dc5.png" alt="banner">
+</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Min Khant Game Shop</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+margin:0;
+font-family:'Orbitron',sans-serif;
+background:#020617;
+color:white;
+}
+
+/* TOP */
+.topbar{
+text-align:center;
+padding:10px;
+border-bottom:2px solid #38bdf8;
+box-shadow:0 0 15px #38bdf8;
+}
+
+.logo-title{
+font-size:20px;
+color:#38bdf8;
+text-shadow:0 0 10px #38bdf8;
+}
+
+.logos img{
+width:40px;
+margin:5px;
+}
+
+/* TAGS */
+.tags{
+display:flex;
+justify-content:center;
+gap:10px;
+padding:10px;
+}
+
+.tag{
+padding:6px 12px;
+border:1px solid #38bdf8;
+border-radius:20px;
+cursor:pointer;
+box-shadow:0 0 10px #38bdf8;
+}
+
+/* FOLDER */
+.folder{
+margin:10px;
+border:1px solid #38bdf8;
+border-radius:10px;
+box-shadow:0 0 12px #38bdf8;
+overflow:hidden;
+}
+
+.folder-header{
+padding:10px;
+background:#0f172a;
+cursor:pointer;
+color:#38bdf8;
+font-weight:bold;
+}
+
+.folder-content{
+display:none;
+padding:10px;
+}
+
+.item{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:8px;
+margin:6px 0;
+border-bottom:1px solid #1e293b;
+}
+
+/* BUTTON */
+.btn{
+min-width:70px;
+background:#38bdf8;
+border:none;
+padding:6px 10px;
+border-radius:10px;
+cursor:pointer;
+font-weight:bold;
+box-shadow:0 0 10px #38bdf8;
+}
+
+/* FORM */
+.overlay{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(5px);
+display:none;
+}
+
+.form{
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:#0f172a;
+padding:15px;
+border-radius:10px;
+box-shadow:0 0 20px #38bdf8;
+display:none;
+width:85%;
+max-width:350px;
+}
+
+input{
+width:95%;
+padding:10px;
+margin:6px 0;
+border:none;
+border-radius:8px;
+background:#38bdf8;
+color:black;
+font-weight:bold;
+}
+
+.wave{
+color:#38bdf8;
+}
+
+.cancel{
+background:red;
+color:white;
+}
+
+/* LOADING */
+#loading,#success{
+display:none;
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+padding:15px;
+background:black;
+border:1px solid #38bdf8;
+border-radius:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+<div class="logo-title">💎 Min Khant Game Shop💎</div>
+<div class="logos">
+ 
+</div>
+</div>
+
+<div class="tags">
+<div class="tag" onclick="showAll()">♦️ALL♦️</div>
+<div class="tag" onclick="filter('mlbb')">♦️MLBB♦️</div>
+<div class="tag" onclick="filter('pubg')">♦️PUBG♦️</div>
+</div>
+
+<!-- PACKS (ALL INCLUDED) -->
+
+<div class="folder mlbb">
+<div class="folder-header" onclick="toggle(this)">💎 Weekly Pass♦️</div>
+<div class="folder-content">
+<div class="item">Weekly Pass — 6500 Ks <button class="btn" onclick="buy('Weekly Pass')">Buy</button></div>
+<div class="item">Weekly Elite — 3750 Ks <button class="btn" onclick="buy('Weekly Elite')">Buy</button></div>
+<div class="item">Monthly Epic — 17500 Ks <button class="btn" onclick="buy('Monthly Epic')">Buy</button></div>
+<div class="item">Twilight Pass — 35500 Ks <button class="btn" onclick="buy('Twilight Pass')">Buy</button></div>
+<div class="item">Starlight — 10500 Ks <button class="btn" onclick="buy('Starlight')">Buy</button></div>
+</div>
+</div>
+
+<div class="folder mlbb">
+<div class="folder-header" onclick="toggle(this)">💎 Diamond Pack♦️</div>
+<div class="folder-content">
+<div class="item">50+50 — 3500 Ks <button class="btn" onclick="buy('50+50')">Buy</button></div>
+<div class="item">150+150 — 10500 Ks <button class="btn" onclick="buy('150+150')">Buy</button></div>
+<div class="item">250+250 — 16800 Ks <button class="btn" onclick="buy('250+250')">Buy</button></div>
+<div class="item">500+500 — 33800 Ks <button class="btn" onclick="buy('500+500')">Buy</button></div>
+</div>
+</div>
+
+<div class="folder mlbb">
+<div class="folder-header" onclick="toggle(this)">💎 Small Pack♦️</div>
+<div class="folder-content">
+<div class="item">11 — 950 Ks <button class="btn" onclick="buy('11')">Buy</button></div>
+<div class="item">22 — 1950 Ks <button class="btn" onclick="buy('22')">Buy</button></div>
+<div class="item">33 — 2800 Ks <button class="btn" onclick="buy('33')">Buy</button></div>
+<div class="item">44 — 3800 Ks <button class="btn" onclick="buy('44')">Buy</button></div>
+<div class="item">86 — 5500 Ks <button class="btn" onclick="buy('86')">Buy</button></div>
+</div>
+</div>
+
+<div class="folder mlbb">
+<div class="folder-header" onclick="toggle(this)">💎 Medium Pack♦️</div>
+<div class="folder-content">
+<div class="item">172 — 10800 Ks <button class="btn" onclick="buy('172')">Buy</button></div>
+<div class="item">257 — 15800 Ks <button class="btn" onclick="buy('257')">Buy</button></div>
+<div class="item">343 — 21500 Ks <button class="btn" onclick="buy('343')">Buy</button></div>
+<div class="item">429 — 26700 Ks <button class="btn" onclick="buy('429')">Buy</button></div>
+<div class="item">515 — 32500 Ks <button class="btn" onclick="buy('515')">Buy</button></div>
+<div class="item">600 — 37000 Ks <button class="btn" onclick="buy('600')">Buy</button></div>
+</div>
+</div>
+
+<div class="folder mlbb">
+<div class="folder-header" onclick="toggle(this)">💎 Large Pack♦️</div>
+<div class="folder-content">
+<div class="item">878 — 53850 Ks <button class="btn" onclick="buy('878')">Buy</button></div>
+<div class="item">963 — 58800 Ks <button class="btn" onclick="buy('963')">Buy</button></div>
+<div class="item">1049 — 64500 Ks <button class="btn" onclick="buy('1049')">Buy</button></div>
+<div class="item">1135 — 69500 Ks <button class="btn" onclick="buy('1135')">Buy</button></div>
+<div class="item">1412 — 86000 Ks <button class="btn" onclick="buy('1412')">Buy</button></div>
+</div>
+</div>
+
+<div class="folder mlbb">
+<div class="folder-header" onclick="toggle(this)">💎 Epic Pack♦️</div>
+<div class="folder-content">
+<div class="item">2195 — 131000 Ks <button class="btn" onclick="buy('2195')">Buy</button></div>
+<div class="item">2901 — 184000 Ks <button class="btn" onclick="buy('2901')">Buy</button></div>
+<div class="item">3688 — 217900 Ks <button class="btn" onclick="buy('3688')">Buy</button></div>
+<div class="item">5532 — 325000 Ks <button class="btn" onclick="buy('5532')">Buy</button></div>
+<div class="item">9288 — 530600 Ks <button class="btn" onclick="buy('9288')">Buy</button></div>
+</div>
+</div>
+
+<div class="folder pubg">
+<div class="folder-header" onclick="toggle(this)">🎮 PUBG UC♦️</div>
+<div class="folder-content">
+<div class="item">60 UC — 4500 Ks <button class="btn" onclick="buy('60 UC')">Buy</button></div>
+<div class="item">120 UC — 9000 Ks <button class="btn" onclick="buy('120 UC')">Buy</button></div>
+<div class="item">180 UC — 15000 Ks <button class="btn" onclick="buy('180 UC')">Buy</button></div>
+<div class="item">325 UC — 21500 Ks <button class="btn" onclick="buy('325 UC')">Buy</button></div>
+<div class="item">385 UC — 25800 Ks <button class="btn" onclick="buy('385 UC')">Buy</button></div>
+<div class="item">445 UC — 30700 Ks <button class="btn" onclick="buy('445 UC')">Buy</button></div>
+<div class="item">660 UC — 43000 Ks <button class="btn" onclick="buy('660 UC')">Buy</button></div>
+<div class="item">985 UC — 64000 Ks <button class="btn" onclick="buy('985 UC')">Buy</button></div>
+<div class="item">1320 UC — 85000 Ks <button class="btn" onclick="buy('1320 UC')">Buy</button></div>
+<div class="item">1800 UC — 107000 Ks <button class="btn" onclick="buy('1800 UC')">Buy</button></div>
+<div class="item">2125 UC — 128000 Ks <button class="btn" onclick="buy('2125 UC')">Buy</button></div>
+<div class="item">2785 UC — 170000 Ks <button class="btn" onclick="buy('2785 UC')">Buy</button></div>
+<div class="item">3850 UC — 205000 Ks <button class="btn" onclick="buy('3850 UC')">Buy</button></div>
+<div class="item">8100 UC — 395000 Ks <button class="btn" onclick="buy('8100 UC')">Buy</button></div>
+<div class="item">16200 UC — 787000 Ks <button class="btn" onclick="buy('16200 UC')">Buy</button></div>
+</div>
+</div>
+
+<!-- FORM -->
+<div class="overlay" id="overlay"></div>
+
+<div class="form" id="form">
+<h3>🛒 Order Form</h3>
+
+<p id="selected"></p>
+
+<input id="gameid" placeholder="Game ID">
+<input id="serverid" placeholder="Server ID">
+
+<p class="wave">💳
+ Payment
+  Wave: 09421625172</p>
+
+<input id="wave" placeholder="Your Wave Number">
+<input id="receipt" placeholder="Receipt ID">
+
+<button class="btn" onclick="confirmOrder()">✅ Confirm</button>
+<button class="btn cancel" onclick="closeForm()">❌ Cancel</button>
+</div>
+
+<div id="loading">Processing...</div>
+<div id="success">✅ Order Sent!</div>
+
+<audio id="clickSound">
+<source src="https://www.soundjay.com/buttons/sounds/button-16.mp3">
+</audio>
+
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
